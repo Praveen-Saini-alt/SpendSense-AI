@@ -1,0 +1,8 @@
+   miss: 'golgappe 40 aur auto 50' -> [(40, 'Other'), (50, 'Travel')]
+   miss: 'cab se airport gaya 640' -> [(640, 'Other')]
+   miss: 'LIC premium 2,500 bhara' -> [(2, 'Bills'), (500, 'Other')]
+   miss: 'pani puri 30 khayi' -> [(30, 'Other')]
+Rules: 16/20
+   miss: 'barber ko 150 diye baal katwaye' -> [(150, 'Health')]
+   miss: 'electrician ko 400 diye pankha theek karwaya' -> [(400, 'Bills')]
+AI   : 18/20
